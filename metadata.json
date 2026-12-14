@@ -1,0 +1,6 @@
+{
+  "name": "Bens Design - Architecture d'Intérieur Casablanca",
+  "description": "Cabinet d'architecture d'intérieur haut de gamme à Casablanca. Conception et suivi de chantier pour villas, appartements, restaurants et commerces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

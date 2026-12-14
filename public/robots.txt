@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bensdesign.ma/sitemap.xml
